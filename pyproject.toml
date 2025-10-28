@@ -1,5 +1,5 @@
 [project]
-name = "alertmanager_mcp_server"
+name = "iflow-mcp_alertmanager_mcp_server"
 version = "1.0.0"
 description = "MCP Server for Prometheus Alertmanager integration"
 readme = "README.md"
